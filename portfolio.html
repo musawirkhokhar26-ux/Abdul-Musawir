@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Musawir | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Playfair+Display:wght@700&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; background-color: #050505; color: #ffffff; }
+        .serif { font-family: 'Playfair+Display', serif; }
+        .gradient-text { background: linear-gradient(90deg, #ff6b6b, #f06292); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .bg-glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <nav class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+        <div class="text-xl font-bold tracking-tighter">Abdul Musawir <span class="text-red-500 text-xs">•</span></div>
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest opacity-70">
+            <a href="#" class="hover:text-red-400 transition">Work</a>
+            <a href="#" class="hover:text-red-400 transition">About</a>
+            <a href="#" class="hover:text-red-400 transition">Contact</a>
+        </div>
+        <button class="md:hidden text-2xl">☰</button>
+    </nav>
+
+    <section class="relative min-h-screen flex flex-col md:flex-row items-center justify-center px-8 max-w-7xl mx-auto">
+        
+        <div class="w-full md:w-1/2 z-10 space-y-6">
+            <p class="text-xl opacity-80 serif">Hi, I'm</p>
+            <h1 class="text-6xl md:text-8xl font-bold leading-none serif">
+                Abdul <br> <span class="gradient-text">Musawir</span>
+            </h1>
+            <p class="text-lg md:text-xl opacity-60 font-light max-w-md">
+                Web Developer | Digital Marketer | AI Content Specialist. Based in Karachi, crafting digital experiences.
+            </p>
+            <div class="flex space-x-4 pt-4">
+                <a href="https://wa.me/qr/YZSVZ5V6FV6VF1" class="px-8 py-3 bg-red-500 hover:bg-red-600 rounded-full font-bold transition flex items-center">
+                    contact Me <span class="ml-2">→</span>
+                </a>
+                <a href="https://abdul-musawir-khokhar.tiiny.site/" target="_blank" class="px-8 py-3 border border-white/20 hover:bg-white/10 rounded-full transition">
+                    View Portfolio
+                </a>
+            </div>
+            
+            <div class="flex space-x-6 pt-12 text-xl opacity-40">
+                <a href="https://github.com/Musawirkhokhar47" class="hover:opacity-100 transition"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/abdul-musawir2004" class="hover:opacity-100 transition"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/musawir823" class="hover:opacity-100 transition"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="w-full md:w-1/2 relative mt-12 md:mt-0 flex justify-center">
+            <div class="relative w-72 h-96 md:w-[450px] md:h-[600px] overflow-hidden rounded-2xl shadow-2xl grayscale hover:grayscale-0 transition duration-700">
+                <img src="new.img.jpeg" 
+                     alt="Abdul Musawir" 
+                     class="w-full h-full object-cover object-center">
+            </div>
+            <div class="absolute -top-10 -right-10 w-32 h-32 rounded-full border border-red-500/30 animate-pulse"></div>
+            <div class="absolute bottom-10 -left-10 w-20 h-20 rounded-full bg-blue-500/20 blur-xl"></div>
+        </div>
+    </section>
+
+    <section class="py-24 px-8 max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
+        <div class="p-8 bg-glass rounded-3xl space-y-4">
+            <h3 class="text-2xl font-bold uppercase tracking-tighter text-red-400">My Bio</h3>
+            <p class="opacity-70 leading-relaxed text-lg">
+                I am a passionate Web Developer and BSCS student with over 5 years of experience in digital products and social media marketing. I specialize in HTML, CSS, JavaScript, and AI-driven content creation.
+            </p>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+            <div class="p-6 bg-glass rounded-2xl flex flex-col justify-center items-center">
+                <span class="text-4xl font-bold">5+</span>
+                <span class="text-xs uppercase opacity-50">Years Exp.</span>
+            </div>
+            <div class="p-6 bg-glass rounded-2xl flex flex-col justify-center items-center">
+                <span class="text-4xl font-bold">100%</span>
+                <span class="text-xs uppercase opacity-50">Dedication</span>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
